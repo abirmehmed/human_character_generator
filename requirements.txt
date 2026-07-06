@@ -1,0 +1,21 @@
+# Human Character Generator - Dependencies
+# Install with: pip install -r requirements.txt
+
+# GUI Framework
+PyQt6>=6.4.0
+
+# 3D Math & Mesh Processing
+numpy>=1.24.0
+
+# Optional: For advanced mesh operations
+trimesh>=3.20.0
+
+# For 3D preview in GUI
+matplotlib>=3.7.0
+
+# Optional: For image processing (texture generation)
+# Pillow>=9.5.0
+
+# Development
+# pytest>=7.3.0
+# black>=23.3.0
